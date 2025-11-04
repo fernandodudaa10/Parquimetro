@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro POO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simulador de Parquímetro</h1>
+        <p>Insira o valor em reais (R$):</p>
+        
+        <input type="number" id="valorInput" placeholder="Ex: 1.50" step="0.01" min="0">
+        <button onclick="simularEstacionamento()">Calcular</button>
+        
+        <div id="resultado" class="resultado">
+            <!-- Os resultados serão exibidos aqui -->
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
